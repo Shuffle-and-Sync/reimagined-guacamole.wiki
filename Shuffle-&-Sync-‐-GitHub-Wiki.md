@@ -1,15 +1,15 @@
 # Shuffle & Sync - GitHub Wiki
 
 ## Table of Contents
-* [[Project Overview](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#project-overview)](#project-overview)
-* [[The Problem & Solution](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#the-problem--solution)](#the-problem--solution)
-* [[Core Features](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#core-features)](#core-features)
-* [[Technical Architecture](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#technical-architecture)](#technical-architecture)
-* [[Product Roadmap](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#product-roadmap)](#product-roadmap)
-* [[Getting Started](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#getting-started)](#getting-started)
-* [[Deployment](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#deployment)](#deployment)
-* [[Development Status](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#development-status)](#development-status)
-* [[Contributing](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#contributing)](#contributing)
+* [Project Overview](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#project-overview)
+* [The Problem & Solution](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#the-problem--solution)
+* [Core Features](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#core-features)
+* [Technical Architecture](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#technical-architecture)
+* [Product Roadmap](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#product-roadmap)
+* [Getting Started](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#getting-started)
+* [Deployment](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#deployment)
+* [Development Status](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#development-status)
+* [Contributing](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#contributing)
 
 ---
 ## Project Overview
@@ -17,7 +17,7 @@
 **Shuffle & Sync** is a streaming coordination platform for collectible card game (TCG) content creators who want to grow their audiences through collaborative content. The platform solves the problem of fragmented, isolated TCG streaming by providing infrastructure that enables multi-creator coordination at scale.
 
 ### Quick Facts
-- **Repository**: [[github.com/Shuffle-and-Sync/reimagined-guacamole](https://github.com/Shuffle-and-Sync/reimagined-guacamole)](https://github.com/Shuffle-and-Sync/reimagined-guacamole)
+- **Repository**: github.com/Shuffle-and-Sync/reimagined-guacamole
 - **Status**: Late development phase, preparing for Q1 2026 launch
 - **Development Timeline**: 3 months (since late August 2025)
 
