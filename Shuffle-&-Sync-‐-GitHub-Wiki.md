@@ -1,5 +1,3 @@
-# Shuffle & Sync - GitHub Wiki
-
 ## Table of Contents
 * [Project Overview](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#project-overview)
 * [The Problem & Solution](https://claude.ai/chat/16053609-5d79-440c-a4bb-66343469838a#the-problem--solution)
